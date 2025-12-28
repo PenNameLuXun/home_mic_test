@@ -66,6 +66,8 @@ public:
 
 
 
+        if(!mic.isNull())startAudio(mic);
+
 
         // QAudioFormat format;
         // format.setSampleRate(44100);
